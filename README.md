@@ -168,8 +168,9 @@
 🗺️ Other Resources
 ------------------
 
-* [Example Sorting Implementations](https://neetcode.io/solutions/sort-an-array) - Neetcode
-* [Algorithms](https://www.khanacademy.org/computing/computer-science/algorithms) - Kahn Academy (Cormen/Balkcom)
+* [Python Built-ins Time Complexities](https://docs.python.org/3/builtins/time-complexity.html) - python docs
+* [Example Sorting Implementations](https://neetcode.io/solutions/sort-an-array) - neetcode
+* [Algorithms](https://www.khanacademy.org/computing/computer-science/algorithms) - kahn academy (cormen/balkcom)
 * [VisuAlgo](https://visualgo.net/en) - visualising data structures and algorithms through animation
 * [ICPC Past Problems](https://icpc.global/worldfinals/past-problems) - international collegiate programming contest
 * [Writing Clear Code](https://introcs.cs.princeton.edu/java/11style/) - introcs.cs.princeton.edu
