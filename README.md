@@ -235,6 +235,7 @@
 - [Union-Find](https://docs.google.com/document/d/e/2PACX-1vRwYsi-g1CKIDpbfhB5Xm9Lp1-OL1ooVI5i3kR4yFMX2ME14ODGZva9dabMM8Pe-Tduj4on8V8TGviZ/pub)
 - [All problems, solutions & test cases](https://bctci.co/all-problems)
 </details>
+<details><summary><a href="https://jeffe.cs.illinois.edu/teaching/algorithms">Algorithms by Jeff Erickson</a></summary></details>
 
 
 ### <img src="https://user-images.githubusercontent.com/7102064/160022421-ed9425eb-6a6b-4849-a090-5a27542b60c3.png" width="24px" /> Videos
