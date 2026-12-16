@@ -1,7 +1,7 @@
 [✨ The Pareto Problem Set](https://leetcode.com/problem-list/2yvx2ha6/)
 ===========================
 
-_<https://www.amanmanazir.com/leetcode>_
+_<https://www.amanmanazir.com/leetcode> ([pdf](https://web.archive.org/web/20250313051136id_/https://s3.amazonaws.com/kajabi-storefronts-production/file-uploads/sites/2148099411/downloads/142ca1e-c4b2-3b52-c8f3-3e3ba636a48a_Problem_Set_1.pdf))_
 
 
 Arrays & Hashing <sup>1</sup>
