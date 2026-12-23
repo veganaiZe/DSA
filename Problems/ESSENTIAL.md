@@ -48,6 +48,7 @@ _Leaning easy medium challenges_
 | problem                                                             | supposedly | categories
 |---------------------------------------------------------------------|------------|-----------
 | [remove letter to equalize frequency](https://leetcode.com/problems/remove-letter-to-equalize-frequency/) | easy | counting, hash table, string
+| [longest common prefix](https://leetcode.com/problems/longest-common-prefix/) | easy | array, string, trie
 | [sort an array](https://leetcode.com/problems/sort-an-array/) [[🚀](https://neetcode.io/solutions/sort-an-array)] | medium | array, divide & conquer, sorting
 | [design hashset](https://leetcode.com/problems/design-hashset/) [[🚀](https://neetcode.io/solutions/design-hashset)] | easy | array, hash function, hash table, linked list, low-level design
 | [design hashmap](https://leetcode.com/problems/design-hashmap/) [[🚀](https://neetcode.io/problems/design-hashmap)] | easy | array, hash function, hash table, linked list, low-level design
